@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Otomí en Temoaya</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+
+<header class="text-center">
+    <div class="container">
+        <h1>Cultura Otomí en Temoaya</h1>
+        <p>Jiquipilco el Viejo</p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">Otomí</a>
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#historia">Historia</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tradiciones">Tradiciones</a></li>
+                <li class="nav-item"><a class="nav-link" href="#artesanias">Artesanías</a></li>
+                <li class="nav-item"><a class="nav-link" href="#gastronomia">Gastronomía</a></li>
+                <li class="nav-item"><a class="nav-link" href="#vestimenta">Vestimenta</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+-------
+<!-- TRADUCTOR OTOMÍ -->
+
+<section id="traductor" class="bg-light">
+    <div class="container">
+        <h2>Lengua Otomí (Traductor interactivo)</h2>
+        <p>Escribe una palabra en otomí o español:</p>
+
+        <div class="row g-2">
+            <div class="col-md-5">
+                <input type="text" id="entrada" class="form-control" placeholder="Ej: kamadi / gracias">
+            </div>
+
+            <div class="col-md-3">
+                <select id="direccion" class="form-select">
+                    <option value="otomi-es">Otomí → Español</option>
+                    <option value="es-otomi">Español → Otomí</option>
+                </select>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-success w-100" onclick="traducir()">Traducir</button>
+            </div>
+
+            <div class="col-md-2">
+                <button class="btn btn-secondary w-100" onclick="hablar()">🔊 Audio</button>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <h4>Resultado:</h4>
+            <p id="resultado" class="fw-bold text-success"></p>
+        </div>
+    </div>
+</section>
+
+<!-- FORMULARIO -->
+<section id="formulario" class="bg-light">
+    <div class="container">
+    <h4>Agregar nueva palabra</h4>
+
+    <div class="row g-2">
+        <div class="col-md-4">
+            <input type="text" id="nuevaOtomi" class="form-control" placeholder="Otomí">
+        </div>
+
+        <div class="col-md-4">
+            <input type="text" id="nuevoEspanol" class="form-control" placeholder="Español">
+        </div>
+
+        <div class="col-md-4">
+            <button class="btn btn-primary w-100" onclick="agregarPalabra()">Guardar</button>
+        </div>
+    </div>
+    </div>
+</section>
+---------
+<section id="historia" class="container">
+    <h2>Historia</h2>
+    <p>Temoaya, en el Estado de México, tiene origen prehispánico y fue habitado principalmente por los otomíes.Después de la conquista española, se convirtió en un importante asentamiento colonial.Actualmente es reconocido por conservar la cultura, lengua y tradiciones otomíes, destacando el Centro Ceremonial  Otomíe como Símbolo de está herencia cultural.</p>
+
+    <div class="row g-3">
+            
+
+            <div class="col-md-7">
+                <img src="img/OIP.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/tm.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+
+
+
+</section>
+     
+
+
+
+<section id="tradiciones" class="bg-light">
+    <div class="container">
+        <h2>Tradiciones</h2>
+        <p>Festividades y Celebraciones
+La fiesta más importante es la del Apóstol Santiago, celebrada el 25 de julio con misas, procesiones, ofrendas florales, música, danzas de apaches y santiaguero, cohetes y juegos pirotécnicos. Otra tradición destacada es la Desvelada Otomí, que ocurre la víspera de una boda, donde las familias se reúnen, bailan y conviven hasta el amanecer, seguida de la ceremonia religiosa y la celebración en casa del novio. Además, se conservan prácticas como el moshte, ayuda comunitaria durante cosechas, festejos familiares o velorios, y la celebración del Día de Muertos. 
+</p>
+   <div class="row g-3">
+            
+
+            <div class="col-md-6">
+                <img src="img/tradicion1.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-6">
+                <img src="img/OIP.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+
+
+<section id="artesanias" class="container">
+    <h2>Artesanías</h2>
+    <p>Las artesanías de Temoaya son reconocidas por su diversidad y calidad. Entre los productos más destacados se encuentran:
+Tapetes: Famosos por su belleza y técnicas tradicionales, que dan identidad a los habitantes. 
+Textiles: Incluyen mantas, sarapes, blusas bordadas y rebozos, elaborados con técnicas ancestrales. 
+Artículos utilitarios: Como ayates, fajas y chincuetes, que reflejan la herencia cultural de la región. 
+Materiales: Se utilizan fibras vegetales y lana de borrego, aunque la producción ha disminuido debido a cambios en las actividades económicas. 
+Estas artesanías no solo son un legado cultural, sino que también representan la habilidad y dedicación de los artesanos otomíes de la región. 
+</p>
+
+</section>
+
+    <div class="row g-3">
+            
+
+            <div class="col-md-4">
+                <img src="img/artesania1.webp"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/artesania2.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+
+<section id="gastronomia" class="bg-light">
+    <div class="container">
+        <h2>Gastronomía</h2>
+        <ul>
+            <li>Tamales</li>
+            <li>Atole</li>
+            <li>Barbacoa</li>
+            <li>Hongos y quelites</li>
+            <li>Pollo con mole rojo</li>
+            <li>Chicharrón de puerco</li>
+        </ul>
+    </div>
+</section>
+ <div class="row g-3">
+            
+
+            <div class="col-md-4">
+                <img src="img/quelites.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/mole.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+<section id="vestimenta" class="container">
+    <h2>Vestimenta</h2>
+    <p>Destaca por sus bordados coloridos y prendas tradicionales...</p>
+    <div class="row g-2">
+            <div class="col-md-6">
+                <img src="img/vestimenta.jpeg"  class="img-fluid gallery-img1">
+            </div>
+
+            <div class="col-md-6">
+                <p>Indumentaria Femenina
+Indumentaria Femenina
+La mujer otomí de Temoaya utiliza principalmente el chincuete, una falda amplia y larga de lana o manta que puede medir entre 2.5 y 3 metros, permitiendo realizar hasta 12 dobleces, uno por cada mes del año. Los colores más comunes para el uso cotidiano son negro con rayas azules, blancas o moradas, mientras que para eventos especiales se emplea el color “moradito”, similar al capulín. 
+MILENIO
+
+La blusa suele ser de popelina o manta blanca, de manga corta, con bordados que representan flores, animales o motivos geométricos, reflejando la cosmovisión otomí. Sobre la blusa se coloca el quexquémetl, una prenda de algodón o lana que puede tener varios colores y se usa como complemento decorativo y ceremonial. 
+TodosLosHechos.es
+
+El ceñidor o faja bordada sujeta el chincuete en la cintura, y tradicionalmente se elaboraba completamente a mano, aunque hoy en día algunas se hacen a máquina. Los huaraches y el rebozo completan el atuendo, siendo esenciales para la vida cotidiana y las festividades. 
+MILENIO
+
+Indumentaria Masculina
+El hombre otomí suele vestir sombrero, ruana con camisa debajo, pantalón oscuro y zapatos resistentes. En ocasiones festivas, el atuendo puede incluir elementos adicionales según la celebración, pero mantiene un estilo funcional y representativo de la cultura local. </p>
+            </div>
+
+            
+</section>
+
+<!-- GALERÍA -->
+<!-- GALERÍA CON MODAL -->
+<section id="galeria" class="bg-light">
+    <div class="container">
+        <h2>Galería</h2>
+
+        <div class="row g-3">
+            <div class="col-md-4">
+                <img src="img/temoaya.webp" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/abuelita.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/ns.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+hg
+        <div class="row g-3">
+            <div class="col-md-4">
+                <img src="img/iglesia.jpg" 
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/temoaya.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+
+            <div class="col-md-4">
+                <img src="img/tp.jpg"
+                     class="img-fluid gallery-img"
+                     >
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<footer>
+    <p>&copy;Proyecto elaborado por los alumnos de la EPO 172</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
